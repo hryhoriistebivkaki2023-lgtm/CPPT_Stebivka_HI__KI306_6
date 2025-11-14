@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"KI306.Stebivka.Lab6","l":"Food"},{"p":"KI306.Stebivka.Lab6","l":"Goods","k":"10"},{"p":"KI306.Stebivka.Lab6","l":"Household_products"},{"p":"KI306.Stebivka.Lab6","l":"Storage_of_goods"},{"p":"KI306.Stebivka.Lab6","l":"Storage_of_goodsDriver"}];updateSearchResults();
